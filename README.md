@@ -1,6 +1,6 @@
 # 🛒 SERA STORE - Professional POS System v1.0
 
-![GitHub stars](https://img.shields.io/github/stars/Ananta0204/Aplikasi-SeraStore?style=for-the-badge)
+![GitHub stars](https://img.shields.io/github/stars/AnantaFirzy/SeraStore-DekstopAplication?style=for-the-badge)
 ![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=java&logoColor=white)
 ![MySQL](https://img.shields.io/badge/MySQL-00000F?style=for-the-badge&logo=mysql&logoColor=white)
 
@@ -9,9 +9,9 @@
 ---
 
 ## 📽️ Demo Aplikasi
-> **Note:** Karena ukuran video yang cukup besar, silakan tonton demo lengkap fitur melalui link di bawah ini:
+> **Note:** Silakan tonton demo lengkap fitur melalui link di bawah ini:
 
-[▶️ KLIK DI SINI UNTUK NONTON VIDEO DEMO SERA STORE](TARUH_LINK_VIDEO_RELEASE_ATAU_YOUTUBE_LU_DISINI)
+[▶️ KLIK DI SINI UNTUK NONTON VIDEO DEMO SERA STORE](https://drive.google.com/file/d/1T7aOCc3IfqWMmgpsrxl8O10UrDC1IsOQ/view?usp=sharing)
 
 ---
 
@@ -62,7 +62,7 @@ Aplikasi ini bukan sekadar pencatat transaksi, tapi sistem manajemen toko yang l
 
 1.  **Clone Repository:**
     ```bash
-    git clone https://github.com/Ananta0204/Aplikasi-SeraStore.git
+    git clone https://github.com/AnantaFirzy/SeraStore-DekstopAplication.git
     ```
 2.  **Import Database:**
     *   Buka phpMyAdmin.
